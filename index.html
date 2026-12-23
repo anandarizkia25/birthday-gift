@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0B1F3A">
+    <title>Happy Birthday, Dasya!</title>
+    <meta name="description" content="Special Birthday Edition untuk Dasya Kahfi! Klik buat buka ucapan, doa, dan kejutan kecil.">
+    <meta property="og:title" content="Happy Birthday, Dasya! 🎉">
+    <meta property="og:description" content="Ada sedikit ucapan dan kejutan kecil buat hari spesial lu. Klik untuk buka!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://anandarizkia25.github.io/birthday-gift/">
+    <meta property="og:image" content="https://anandarizkia25.github.io/birthday-gift/images/dasya5.jpeg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#071426',
+                            900: '#0B1F3A',
+                            800: '#112D52',
+                            700: '#1B3F6E',
+                            600: '#27548A',
+                        },
+                        skysoft: {
+                            50: '#F2F8FF',
+                            100: '#E1F0FF',
+                            200: '#C2E2FF',
+                            300: '#93CDFF',
+                            400: '#60B5FF',
+                            500: '#3898F5',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0B1F3A;
+        }
+
+        .font-serif-custom {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Subtle background grid pattern */
+        .bg-grid-navy {
+            background-image:
+                linear-gradient(to right, rgba(147, 205, 255, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(147, 205, 255, 0.06) 1px, transparent 1px);
+            background-size: 44px 44px;
+        }
+
+        .bg-grid-light {
+            background-image:
+                linear-gradient(to right, rgba(11, 31, 58, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(11, 31, 58, 0.04) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        /* Scroll reveal animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 120ms; }
+        .reveal-delay-2 { transition-delay: 240ms; }
+        .reveal-delay-3 { transition-delay: 360ms; }
+
+        /* Gentle floating animation */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: floatSlow 5.5s ease-in-out infinite;
+        }
+
+        /* Candle flame flicker */
+        @keyframes flicker {
+            0%, 100% { transform: scale(1) rotate(-1.5deg); opacity: 1; }
+            35% { transform: scale(1.06, 0.95) rotate(2deg); opacity: 0.95; }
+            70% { transform: scale(0.96, 1.07) rotate(-2deg); opacity: 1; }
+        }
+        .candle-flame {
+            transform-origin: center bottom;
+            animation: flicker 1.4s ease-in-out infinite;
+        }
+        .candle-flame.delay-1 { animation-delay: 0.25s; }
+        .candle-flame.delay-2 { animation-delay: 0.55s; }
+
+        /* Smoke rise after blowing candles */
+        @keyframes smokeRise {
+            0% { transform: translateY(0) scale(0.6); opacity: 0.75; }
+            100% { transform: translateY(-28px) scale(1.5); opacity: 0; }
+        }
+        .smoke-puff {
+            animation: smokeRise 1.4s ease-out forwards;
+        }
+
+        /* Equalizer bars for music button */
+        @keyframes eqBar {
+            0%, 100% { height: 5px; }
+            50% { height: 15px; }
+        }
+        .eq-bar {
+            width: 3px;
+            border-radius: 9999px;
+            background-color: #93CDFF;
+            height: 5px;
+            transition: height 0.2s ease;
+        }
+        .is-playing .eq-bar-1 { animation: eqBar 0.75s ease-in-out infinite; }
+        .is-playing .eq-bar-2 { animation: eqBar 0.55s ease-in-out infinite 0.15s; }
+        .is-playing .eq-bar-3 { animation: eqBar 0.85s ease-in-out infinite 0.3s; }
+
+        /* Photo frame hover */
+        .photo-clickable {
+            cursor: zoom-in;
+        }
+        .photo-clickable img {
+            transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .photo-clickable:hover img {
+            transform: scale(1.04);
+        }
+    </style>
+</head>
+<body class="text-navy-900 antialiased selection:bg-skysoft-200 selection:text-navy-900 overflow-x-hidden">
+
+    <!-- Layar Pembuka (Agar Lagu Langsung Autoplay Tanpa Diblokir Browser) -->
+    <div id="openingOverlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center min-h-[100dvh] bg-navy-900 bg-grid-navy text-white px-6 text-center transition-opacity duration-700">
+        <span class="px-4 py-1.5 rounded-full bg-white/10 border border-skysoft-300/30 text-skysoft-200 text-xs font-semibold tracking-[0.2em] uppercase mb-5">
+            Special Gift ✨
+        </span>
+        <h1 class="font-serif-custom text-4xl sm:text-5xl font-semibold mb-4">
+            Hai, <span class="italic text-skysoft-300">Dasya!</span>
+        </h1>
+        <p class="text-skysoft-100/80 text-sm sm:text-base max-w-md mb-8 leading-relaxed">
+            Ada sedikit ucapan dan kejutan kecil buat hari spesial lu. Klik tombol di bawah ya!
+        </p>
+        <button onclick="openInvitation()" class="px-8 py-3.5 rounded-full bg-skysoft-300 hover:bg-skysoft-200 active:scale-95 text-navy-950 font-semibold text-sm shadow-xl shadow-skysoft-400/20 transition transform hover:scale-105 touch-manipulation cursor-pointer">
+            Buka Kejutan 🎉
+        </button>
+    </div>
+
+    <!-- Navbar Minimalis Adaptif -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-navy-900/75 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+            <a href="#beranda" class="flex items-center gap-2.5 group">
+                <span class="w-2.5 h-2.5 rounded-full bg-skysoft-300 group-hover:scale-125 transition"></span>
+                <span class="font-serif-custom text-lg sm:text-xl font-semibold text-white tracking-wide">
+                    Dasya1️⃣7️⃣<span class="text-skysoft-300"></span>
+                </span>
+            </a>
+
+            <div class="hidden sm:flex items-center gap-7 text-xs font-medium tracking-wide uppercase text-skysoft-100/80">
+                <a href="#beranda" class="nav-link hover:text-white transition">Beranda</a>
+                <a href="#ucapan" class="nav-link hover:text-white transition">Ucapan</a>
+                <a href="#harapan" class="nav-link hover:text-white transition">Harapan</a>
+                <a href="#wish" class="nav-link hover:text-white transition">Make a Wish</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Side Chapter Dots (Desktop) -->
+    <aside aria-label="Navigasi Halaman" class="hidden lg:flex fixed right-6 top-1/2 -translate-y-1/2 z-30 flex-col items-center gap-3.5">
+        <a href="#beranda" data-section="beranda" title="01 • Beranda" class="chapter-dot w-2.5 h-2.5 rounded-full bg-skysoft-300/50 border border-white/60 transition-all duration-300 hover:scale-125"></a>
+        <a href="#ucapan" data-section="ucapan" title="02 • Ucapan" class="chapter-dot w-2.5 h-2.5 rounded-full bg-skysoft-300/50 border border-white/60 transition-all duration-300 hover:scale-125"></a>
+        <a href="#harapan" data-section="harapan" title="03 • Doa & Harapan" class="chapter-dot w-2.5 h-2.5 rounded-full bg-skysoft-300/50 border border-white/60 transition-all duration-300 hover:scale-125"></a>
+        <a href="#wish" data-section="wish" title="04 • Make a Wish" class="chapter-dot w-2.5 h-2.5 rounded-full bg-skysoft-300/50 border border-white/60 transition-all duration-300 hover:scale-125"></a>
+    </aside>
+
+    <!-- ===================================================================== -->
+    <!-- HALAMAN 1 : HERO SECTION (NAVY + BIRU MUDA + PUTIH) • FOTO 1          -->
+    <!-- ===================================================================== -->
+    <section id="beranda" class="relative min-h-screen flex items-center bg-navy-900 bg-grid-navy text-white pt-24 pb-16 px-5 sm:px-8 overflow-hidden">
+        <!-- Ambient Soft Blue Glows -->
+        <div class="pointer-events-none absolute -top-28 -left-24 w-96 h-96 rounded-full bg-skysoft-400/20 blur-3xl"></div>
+        <div class="pointer-events-none absolute bottom-0 right-0 w-[28rem] h-[28rem] rounded-full bg-skysoft-300/15 blur-3xl"></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+            <!-- Left Text Column -->
+            <div class="lg:col-span-7 text-center lg:text-left reveal visible">
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-skysoft-300/30 text-skysoft-200 text-xs font-semibold tracking-[0.2em] uppercase mb-7">
+                    <span class="w-1.5 h-1.5 rounded-full bg-skysoft-300 animate-pulse"></span>
+                    Special Birthday Edition
+                </div>
+
+                <h1 class="font-serif-custom text-5xl sm:text-6xl lg:text-7xl font-semibold leading-[1.08] tracking-tight text-white mb-6">
+                    Happy Birthday,
+                    <span class="block italic text-skysoft-300 mt-1">Dasya Kahfi!</span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-skysoft-100/80 max-w-xl mx-auto lg:mx-0 leading-relaxed mb-9">
+                    Selamat bertambah usia ya NOOB! Halaman spesial ini dibikin khusus buat lu—scroll pelan-pelan ke bawah, di setiap halamannya ada doa, cerita, dan kejutan kecil dari gua.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
+                    <a href="#ucapan" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white text-navy-900 hover:bg-skysoft-100 font-semibold text-sm shadow-xl shadow-navy-950/40 transition transform hover:-translate-y-0.5">
+                        Buka Ucapan
+                        <span aria-hidden="true">↓</span>
+                    </a>
+                    <button onclick="fireConfetti()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-navy-800/80 hover:bg-navy-700 text-skysoft-200 border border-skysoft-300/30 font-semibold text-sm transition transform hover:-translate-y-0.5">
+                        <span>🎉</span>
+                        Lempar Confetti
+                    </button>
+                </div>
+
+                <!-- Minimal metadata strip -->
+                <div class="mt-10 pt-7 border-t border-white/10 flex flex-wrap items-center justify-center lg:justify-start gap-x-8 gap-y-3 text-xs text-skysoft-200/75">
+                    <div class="flex items-center gap-2">
+                        <span class="text-skysoft-300 font-semibold">01 / 04</span>
+                        <span>Halaman Utama</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-skysoft-300 font-semibold">Untuk</span>
+                        <span>Dasya</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-skysoft-300 font-semibold">Dari</span>
+                        <span>Nanda Cantik</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Featured Photo Column (dasya5.jpeg) -->
+            <div class="lg:col-span-5 flex justify-center lg:justify-end reveal reveal-delay-1 visible">
+                <div class="relative w-full max-w-[340px] sm:max-w-[380px]">
+                    <!-- Offset Sky Blue Decorative Frame -->
+                    <div class="absolute -inset-3 rounded-[2rem] bg-gradient-to-tr from-skysoft-400/30 via-skysoft-200/20 to-white/10 rotate-3 border border-skysoft-300/25"></div>
+
+                    <!-- Main Portrait Frame -->
+                    <div onclick="openLightbox(0)" class="photo-clickable relative bg-white p-3 rounded-[1.85rem] shadow-2xl shadow-navy-950/60">
+                        <div class="relative aspect-[4/5] w-full overflow-hidden rounded-[1.35rem] bg-navy-950">
+                            <img
+                                src="./images/dasya5.jpeg"
+                                alt="Dasya tersenyum mengenakan kaos biru muda"
+                                class="w-full h-full object-cover object-[50%_72%]"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/45 via-transparent to-transparent"></div>
+                            <span class="absolute bottom-3.5 left-3.5 px-3 py-1 rounded-full bg-white/90 backdrop-blur-sm text-navy-900 text-[11px] font-semibold tracking-wide shadow">
+                                Birthday Boy ✨
+                            </span>
+                        </div>
+                        <div class="pt-3.5 pb-1 px-2 flex items-center justify-between">
+                            <div>
+                                <p class="text-xs text-navy-700/70 mt-0.5">Klik foto untuk lihat penuh</p>
+                            </div>
+                            <span class="w-8 h-8 rounded-full bg-skysoft-100 text-navy-800 flex items-center justify-center text-xs font-bold">
+                                01
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Floating Mini Accent Chip -->
+                    <div class="animate-float hidden sm:flex items-center gap-2.5 absolute -left-10 top-10 bg-navy-800/95 backdrop-blur-md border border-skysoft-300/35 px-4 py-2.5 rounded-2xl shadow-xl">
+                        <span class="w-8 h-8 rounded-xl bg-skysoft-300/20 text-skysoft-200 flex items-center justify-center text-base">🎂</span>
+                        <div class="text-left">
+                            <p class="text-[11px] uppercase tracking-wider text-skysoft-300 font-semibold">New Chapter</p>
+                            <p class="text-xs font-medium text-white">Level up day!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- HALAMAN 2 : SURAT / WISH DARI NANDA (PUTIH + BIRU MUDA) • FOTO 2      -->
+    <!-- ===================================================================== -->
+    <section id="ucapan" class="relative min-h-screen scroll-mt-16 flex items-center bg-white py-24 px-5 sm:px-8 overflow-hidden">
+        <!-- Soft decorative corner tint -->
+        <div class="pointer-events-none absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-skysoft-50/90 to-transparent"></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+            <!-- Photo Column on Left (dasya.jpeg) -->
+            <div class="lg:col-span-5 order-2 lg:order-1 flex justify-center reveal">
+                <div class="relative w-full max-w-[370px]">
+                    <!-- Soft Sky Backdrop Pill -->
+                    <div class="absolute -bottom-5 -left-5 w-full h-full rounded-[2rem] bg-skysoft-100 border border-skysoft-200"></div>
+
+                    <div onclick="openLightbox(1)" class="photo-clickable relative bg-white p-3 rounded-[2rem] shadow-xl shadow-navy-900/10 border border-skysoft-100">
+                        <div class="aspect-[4/5] w-full overflow-hidden rounded-[1.5rem] bg-skysoft-50">
+                            <img
+                                src="./images/dasya.jpeg"
+                                alt="Dasya dengan latar pemandangan pegunungan sejuk"
+                                class="w-full h-full object-cover object-[50%_58%]"
+                            >
+                        </div>
+                        <div class="pt-4 pb-1.5 px-2.5 flex items-center justify-between">
+                            <div>
+                                <p class="text-xs text-navy-700/70 mt-0.5">Klik foto untuk lihat penuh</p>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full bg-navy-900 text-white text-[11px] font-semibold">02</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Letter Column on Right -->
+            <div class="lg:col-span-7 order-1 lg:order-2 reveal reveal-delay-1">
+                <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] uppercase text-skysoft-500 mb-3">
+                    <span>02 / 04</span>
+                    <span class="w-8 h-[1.5px] bg-skysoft-300"></span>
+                    <span>A Little Note</span>
+                </div>
+
+                <h2 class="font-serif-custom text-3xl sm:text-5xl font-semibold text-navy-900 leading-tight mb-7">
+                    Sedikit Ucapan Buat <span class="italic text-navy-600">Yang Lagi Ultah</span>
+                </h2>
+
+                <div class="relative bg-skysoft-50/85 border border-skysoft-200/80 rounded-[2rem] p-7 sm:p-10 shadow-sm">
+                    <!-- Decorative Quote Mark -->
+                    <span aria-hidden="true" class="font-serif-custom text-7xl leading-none text-skysoft-300/60 absolute top-4 right-7 select-none">“</span>
+
+                    <div class="space-y-4 text-navy-800/90 text-base sm:text-lg leading-relaxed relative z-10">
+                        <p>
+                            Hai <strong class="font-semibold text-navy-900">Dasya BOT</strong>, selamat ulang tahun yang ke-17 ya‼️
+                        </p>
+                        <p>
+                            Akhirnya lu resmi 17, udah bisa bikin KTP, udah bisa buka rekening sendiri, udah bisa ditilang pake nama sendiri tanpa ngeles "masih di bawah umur pak" WKWKWWK.
+                        </p>
+                        <p>
+                            Gila sih, ga kerasa lu udah segede ini. Perasaan baru kemarin kita masih suka, sekarang udah jadi bocah TSM yang hidupnya di bengkel, sama di Land of Dawn🛠️⛓️.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-skysoft-200 flex items-center justify-between">
+                        <div>
+                            <p class="text-xs uppercase tracking-widest text-navy-900/60 font-semibold">Ditulis khusus oleh</p>
+                            <p class="text-xs uppercase tracking-widest text-navy-900/60 font-semibold">Nanda Cantik 😝</p>
+                        </div>
+                        <span class="px-4 py-1.5 rounded-full bg-white border border-skysoft-200 text-xs font-semibold text-navy-800 shadow-sm">
+                            Happy Level Up!
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- HALAMAN 3 : DOA & HARAPAN (BIRU MUDA LEMBUT + NAVY + PUTIH) • FOTO 3  -->
+    <!-- ===================================================================== -->
+    <section id="harapan" class="relative min-h-screen scroll-mt-16 flex items-center bg-gradient-to-b from-skysoft-100 via-skysoft-50 to-white pt-28 pb-24 px-5 sm:px-8 overflow-hidden">
+        <!-- Subtle Grid Overlay Layer -->
+        <div class="pointer-events-none absolute inset-0 bg-grid-light"></div>
+        <div class="relative z-10 max-w-6xl mx-auto w-full">
+            <!-- Section Header -->
+            <div class="max-w-2xl mb-12 reveal">
+                <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] uppercase text-navy-600 mb-3">
+                    <span>03 / 04</span>
+                    <span class="w-8 h-[1.5px] bg-navy-600/40"></span>
+                    <span>Doa &amp; Harapan</span>
+                </div>
+                <h2 class="font-serif-custom text-3xl sm:text-5xl font-semibold text-navy-900 leading-tight">
+                    Wish Gua Buat <span class="italic text-skysoft-500">Dasya</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Stacked Wishes Grid (4 clean cards) -->
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5 reveal">
+                    <article class="group bg-white p-6 rounded-3xl border border-skysoft-200/80 shadow-sm hover:shadow-xl hover:shadow-navy-900/5 hover:-translate-y-1 transition duration-300">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="w-11 h-11 rounded-2xl bg-navy-900 text-skysoft-200 flex items-center justify-center text-lg shadow-sm">💪🏻</span>
+                            <span class="text-xs font-bold tracking-widest text-skysoft-400">01</span>
+                        </div>
+                        <h3 class="font-semibold text-lg text-navy-900 mb-2">Sehat Terus</h3>
+                        <p class="text-sm text-navy-700/80 leading-relaxed">
+                            Semoga lu sehat terus, biar bisa ngelakuin semua hal random yang lu suka, tanpa badan lu ngedrop mulu. Pokoknya jaga badan lu baik-baik ya.
+                        </p>
+                    </article>
+
+                    <article class="group bg-white p-6 rounded-3xl border border-skysoft-200/80 shadow-sm hover:shadow-xl hover:shadow-navy-900/5 hover:-translate-y-1 transition duration-300">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="w-11 h-11 rounded-2xl bg-skysoft-100 text-navy-900 flex items-center justify-center text-lg">💸</span>
+                            <span class="text-xs font-bold tracking-widest text-skysoft-400">02</span>
+                        </div>
+                        <h3 class="font-semibold text-lg text-navy-900 mb-2">Rezeki Lancar</h3>
+                        <p class="text-sm text-navy-700/80 leading-relaxed">
+                            Semoga rezeki lu lancar terus, bisa beli apa yang lu mau, nabung juga jangan lupa! jangan dibeliin rokok mulu duitnya.
+                        </p>
+                    </article>
+
+                    <article class="group bg-white p-6 rounded-3xl border border-skysoft-200/80 shadow-sm hover:shadow-xl hover:shadow-navy-900/5 hover:-translate-y-1 transition duration-300">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="w-11 h-11 rounded-2xl bg-skysoft-100 text-navy-900 flex items-center justify-center text-lg">🎓</span>
+                            <span class="text-xs font-bold tracking-widest text-skysoft-400">03</span>
+                        </div>
+                        <h3 class="font-semibold text-lg text-navy-900 mb-2">Lulus & Sukses</h3>
+                        <p class="text-sm text-navy-700/80 leading-relaxed">
+                            Semoga lu lulus TSM dengan aman, ga ada drama, langsung dapet kerja enak. Biar cepet punya duit sendiri, bisa traktir gua deh.
+                        </p>
+                    </article>
+
+                    <article class="group bg-navy-900 p-6 rounded-3xl border border-navy-800 shadow-lg shadow-navy-900/15 hover:-translate-y-1 transition duration-300 text-white">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="w-11 h-11 rounded-2xl bg-skysoft-300/20 text-skysoft-200 flex items-center justify-center text-lg">🧟‍♂️</span>
+                            <span class="text-xs font-bold tracking-widest text-skysoft-300">04</span>
+                        </div>
+                        <h3 class="font-semibold text-lg text-white mb-2">Tetep Jadi Dasya</h3>
+                        <p class="text-sm text-skysoft-100/80 leading-relaxed">
+                            Semoga lu makin dewasa dikit lah. Tapi tetep jadi Dasya yang kocak, yang asik diajak nongkrong, dan yang BOT.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- Right Featured Photo (dasya2.jpeg) -->
+                <div class="lg:col-span-5 flex justify-center lg:justify-end reveal reveal-delay-1">
+                    <div class="relative w-full max-w-[350px]">
+                        <!-- Navy geometric accent -->
+                        <div class="absolute -top-4 -right-4 w-28 h-28 rounded-3xl bg-navy-900/90 -z-0"></div>
+                        <div class="absolute -bottom-4 -left-4 w-36 h-36 rounded-full bg-skysoft-200/80 -z-0"></div>
+
+                        <div onclick="openLightbox(2)" class="photo-clickable relative z-10 bg-white p-3 rounded-[2rem] shadow-2xl shadow-navy-900/15 border border-skysoft-200">
+                            <div class="aspect-[3/4] w-full overflow-hidden rounded-[1.5rem] bg-navy-900">
+                                <img
+                                    src="./images/dasya2.jpeg"
+                                    alt="Dasya berpose peace sign memakai kaos biru muda"
+                                    class="w-full h-full object-cover object-[50%_30%]"
+                                >
+                            </div>
+                            <div class="pt-3.5 pb-1 px-2 flex items-center justify-between">
+                                <div>
+                                    <p class="text-xs text-navy-700/70 mt-0.5">Klik foto untuk lihat penuh</p>
+                                </div>
+                                <span class="w-8 h-8 rounded-full bg-skysoft-100 text-navy-900 flex items-center justify-center text-xs font-bold">03</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- HALAMAN 4 : MAKE A WISH & TIUP LILIN (NAVY + SKY BLUE) • FOTO 4       -->
+    <!-- ===================================================================== -->
+    <section id="wish" class="relative min-h-screen scroll-mt-16 flex items-center bg-navy-900 bg-grid-navy text-white py-24 px-5 sm:px-8 overflow-hidden">
+        <!-- Ambient Blue Glow -->
+        <div class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[36rem] h-[36rem] rounded-full bg-skysoft-400/10 blur-3xl"></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Photo (dasya3.jpeg) -->
+            <div class="lg:col-span-5 flex justify-center reveal">
+                <div class="relative w-full max-w-[350px]">
+                    <div class="absolute -inset-2.5 rounded-[2rem] border border-skysoft-300/25 -rotate-2"></div>
+                    <div onclick="openLightbox(3)" class="photo-clickable relative bg-navy-800/90 backdrop-blur-md p-3 rounded-[1.85rem] border border-white/15 shadow-2xl">
+                        <div class="aspect-[4/5] w-full overflow-hidden rounded-[1.35rem] bg-navy-950">
+                            <img
+                                src="./images/dasya3.jpeg"
+                                alt="Momen seru Dasya saat berkumpul malam hari"
+                                class="w-full h-full object-cover object-[50%_28%]"
+                            >
+                        </div>
+                        <div class="pt-3.5 pb-1 px-2 flex items-center justify-between">
+                            <div>
+                                <p class="text-xs text-skysoft-200/70 mt-0.5">Klik foto untuk lihat penuh</p>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full bg-skysoft-300/20 text-skysoft-200 text-xs font-bold">04</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Interactive Birthday Cake Card -->
+            <div class="lg:col-span-7 reveal reveal-delay-1">
+                <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] uppercase text-skysoft-300 mb-3">
+                    <span>04 / 04</span>
+                    <span class="w-8 h-[1.5px] bg-skysoft-300/40"></span>
+                    <span>Birthday Ritual</span>
+                </div>
+
+                <h2 class="font-serif-custom text-3xl sm:text-5xl font-semibold text-white leading-tight mb-4">
+                    Make a Wish &amp; <span class="italic text-skysoft-300">Tiup Lilinnya!</span>
+                </h2>
+                <p class="text-skysoft-100/80 text-sm sm:text-base max-w-xl mb-8 leading-relaxed">
+                    Sebelum tutup web-nya, lu tutup mata sebentar, sebut satu harapan lu di dalam hati, lalu klik tombol di bawah buat tiup lilinnya!
+                </p>
+
+                <!-- Interactive Cake Panel -->
+                <div class="bg-white/[0.06] backdrop-blur-md border border-skysoft-300/25 rounded-[2rem] p-7 sm:p-9 text-center shadow-2xl">
+                    <!-- Custom SVG Cake (Navy, Sky Blue, White) -->
+                    <div class="flex justify-center mb-5">
+                        <svg viewBox="0 0 240 190" class="w-56 h-44 sm:w-64 sm:h-48 overflow-visible" aria-label="Kue Ulang Tahun Dasya">
+                            <!-- Soft glow behind flames -->
+                            <ellipse id="flameGlow" cx="120" cy="48" rx="58" ry="26" fill="rgba(147, 205, 255, 0.22)" class="transition-opacity duration-500" />
+
+                            <!-- Smoke puffs (hidden initially) -->
+                            <g id="smokeGroup" class="opacity-0 pointer-events-none">
+                                <circle cx="88" cy="44" r="5" fill="#E1F0FF" opacity="0.65" />
+                                <circle cx="120" cy="36" r="6" fill="#E1F0FF" opacity="0.7" />
+                                <circle cx="152" cy="44" r="5" fill="#E1F0FF" opacity="0.65" />
+                            </g>
+
+                            <!-- Candles -->
+                            <rect x="83" y="54" width="10" height="32" rx="4" fill="#93CDFF" />
+                            <line x1="88" y1="49" x2="88" y2="54" stroke="#E1F0FF" stroke-width="2" stroke-linecap="round" />
+                            <rect x="115" y="46" width="10" height="40" rx="4" fill="#FFFFFF" />
+                            <line x1="120" y1="41" x2="120" y2="46" stroke="#E1F0FF" stroke-width="2" stroke-linecap="round" />
+                            <rect x="147" y="54" width="10" height="32" rx="4" fill="#93CDFF" />
+                            <line x1="152" y1="49" x2="152" y2="54" stroke="#E1F0FF" stroke-width="2" stroke-linecap="round" />
+
+                            <!-- Flames -->
+                            <g id="flamesGroup" class="transition-opacity duration-300">
+                                <g class="candle-flame">
+                                    <path d="M88 30 C94 38, 94 47, 88 49 C82 47, 82 38, 88 30 Z" fill="#FDE68A" />
+                                    <path d="M88 36 C91 41, 91 46, 88 48 C85 46, 85 41, 88 36 Z" fill="#FFFFFF" />
+                                </g>
+                                <g class="candle-flame delay-1">
+                                    <path d="M120 21 C127 30, 127 39, 120 42 C113 39, 113 30, 120 21 Z" fill="#FDE68A" />
+                                    <path d="M120 28 C123 33, 123 39, 120 41 C117 39, 117 33, 120 28 Z" fill="#FFFFFF" />
+                                </g>
+                                <g class="candle-flame delay-2">
+                                    <path d="M152 30 C158 38, 158 47, 152 49 C146 47, 146 38, 152 30 Z" fill="#FDE68A" />
+                                    <path d="M152 36 C155 41, 155 46, 152 48 C149 46, 149 41, 152 36 Z" fill="#FFFFFF" />
+                                </g>
+                            </g>
+
+                            <!-- Top Cake Layer -->
+                            <rect x="64" y="84" width="112" height="36" rx="12" fill="#E1F0FF" />
+                            <path d="M64 95 Q76 107 88 95 Q100 107 112 95 Q124 107 136 95 Q148 107 160 95 Q168 104 176 96 L176 89 C176 85 172 84 166 84 L74 84 C68 84 64 85 64 89 Z" fill="#FFFFFF" />
+
+                            <!-- Bottom Cake Layer -->
+                            <rect x="44" y="118" width="152" height="44" rx="14" fill="#60B5FF" />
+                            <rect x="44" y="118" width="152" height="12" rx="6" fill="#93CDFF" />
+                            <circle cx="72" cy="142" r="3.5" fill="#FFFFFF" opacity="0.9" />
+                            <circle cx="96" cy="142" r="3.5" fill="#0B1F3A" opacity="0.45" />
+                            <circle cx="120" cy="142" r="3.5" fill="#FFFFFF" opacity="0.9" />
+                            <circle cx="144" cy="142" r="3.5" fill="#0B1F3A" opacity="0.45" />
+                            <circle cx="168" cy="142" r="3.5" fill="#FFFFFF" opacity="0.9" />
+
+                            <!-- Cake Plate -->
+                            <rect x="28" y="162" width="184" height="10" rx="5" fill="#FFFFFF" />
+                            <rect x="62" y="172" width="116" height="6" rx="3" fill="#C2E2FF" opacity="0.7" />
+                        </svg>
+                    </div>
+
+                    <div id="wishMessage" class="min-h-[3.25rem] flex items-center justify-center mb-6">
+                        <p class="text-sm sm:text-base text-skysoft-100/90">
+                            Lilinnya masih menyala nih—siap buat make a wish? ✨
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-center gap-3">
+                        <button id="blowBtn" onclick="blowCandles()" class="px-7 py-3 rounded-full bg-skysoft-300 hover:bg-skysoft-200 text-navy-950 font-semibold text-sm shadow-lg shadow-skysoft-400/20 transition transform hover:-translate-y-0.5">
+                            🎂 Tiup Lilinnya!
+                        </button>
+                        <button id="relightBtn" onclick="relightCandles()" class="hidden px-6 py-3 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/20 font-medium text-sm transition">
+                            Nyalain Lagi ✨
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Signature -->
+    <footer id="penutup" class="bg-navy-950 border-t border-white/10 py-12 px-5 text-center pb-24 sm:pb-12">
+        <div class="max-w-4xl mx-auto">
+            <div class="inline-flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 px-8 py-4 rounded-2xl bg-white/[0.06] border border-skysoft-300/25">
+                <p class="text-sm sm:text-base font-medium text-skysoft-100/80">
+                    From: <span class="font-serif-custom italic font-semibold text-skysoft-300 text-lg">Nanda Cantik</span>
+                </p>
+                <span class="hidden sm:inline text-skysoft-300/40">•</span>
+                <p class="text-sm sm:text-base font-medium text-skysoft-100/80">
+                    To: <span class="font-serif-custom italic font-semibold text-skysoft-300 text-lg">Dasya</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- PHOTO LIGHTBOX MODAL (Klik foto mana pun untuk lihat ukuran penuh)    -->
+    <!-- ===================================================================== -->
+    <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/90 backdrop-blur-md p-4 sm:p-6">
+        <button onclick="closeLightbox()" aria-label="Tutup foto" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white text-xl flex items-center justify-center transition">
+            ✕
+        </button>
+
+        <button onclick="changeLightbox(-1)" aria-label="Foto sebelumnya" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white text-lg flex items-center justify-center transition">
+            ‹
+        </button>
+
+        <div class="max-w-lg w-full text-center">
+            <div class="bg-white p-2.5 rounded-3xl shadow-2xl inline-block max-w-full">
+                <img id="lightboxImg" src="" alt="Foto Dasya" class="max-h-[74vh] w-auto rounded-2xl object-contain mx-auto">
+            </div>
+            <p id="lightboxCaption" class="text-skysoft-100 text-sm font-medium mt-4"></p>
+        </div>
+
+        <button onclick="changeLightbox(1)" aria-label="Foto berikutnya" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white text-lg flex items-center justify-center transition">
+            ›
+        </button>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- AUDIO PLAYER (AUTOPLAY + LOOP + FALLBACK + FLOATING PILL)             -->
+    <!-- ===================================================================== -->
+    <audio id="bgMusic" loop preload="auto" playsinline>
+        <source src="./audio/lagu.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" onclick="toggleMusic()" class="fixed bottom-5 right-5 z-40 pl-4 pr-5 py-3 bg-navy-900 hover:bg-navy-800 text-white text-xs sm:text-sm font-semibold rounded-full shadow-2xl shadow-navy-950/40 border border-skysoft-300/35 flex items-center gap-3 transition transform hover:scale-105">
+        <span class="flex items-end gap-[3px] h-4" aria-hidden="true">
+            <span class="eq-bar eq-bar-1"></span>
+            <span class="eq-bar eq-bar-2"></span>
+            <span class="eq-bar eq-bar-3"></span>
+        </span>
+        <span id="musicText">Putar Lagu</span>
+    </button>
+
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        // 1. Confetti with Navy, Light Blue, and White palette
+        function fireConfetti() {
+            const palette = ['#0B1F3A', '#3898F5', '#93CDFF', '#E1F0FF', '#FFFFFF'];
+            confetti({
+                particleCount: 85,
+                spread: 75,
+                origin: { y: 0.62 },
+                colors: palette
+            });
+            setTimeout(() => {
+                confetti({
+                    particleCount: 45,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0.05, y: 0.7 },
+                    colors: palette
+                });
+                confetti({
+                    particleCount: 45,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 0.95, y: 0.7 },
+                    colors: palette
+                });
+            }, 180);
+        }
+
+        // 2. Background Music Controller (Autoplay + Loop + Fallback)
+        const music = document.getElementById('bgMusic');
+        const musicBtn = document.getElementById('musicBtn');
+        const musicText = document.getElementById('musicText');
+        let isPlaying = false;
+        let userManuallyPaused = false;
+
+        music.volume = 1.0;
+        music.loop = true;
+
+        function updateMusicUI(playing) {
+            isPlaying = playing;
+            musicText.textContent = playing ? 'Pause Lagu' : 'Putar Lagu';
+            musicBtn.classList.toggle('is-playing', playing);
+        }
+
+        function playMusic() {
+            if (userManuallyPaused) return;
+            const playPromise = music.play();
+            if (playPromise !== undefined) {
+                playPromise.then(() => {
+                    updateMusicUI(true);
+                }).catch(() => {
+                    updateMusicUI(false);
+                });
+            }
+        }
+
+        function toggleMusic() {
+            if (isPlaying) {
+                userManuallyPaused = true;
+                music.pause();
+                updateMusicUI(false);
+            } else {
+                userManuallyPaused = false;
+                playMusic();
+            }
+        }
+
+        // Lock scroll sementara overlay pembuka tampil agar rapi di HP
+        document.body.style.overflow = 'hidden';
+
+        // Opening overlay trigger (agar lagu langsung menyala mulus saat tombol diklik)
+        function openInvitation() {
+            const overlay = document.getElementById('openingOverlay');
+            overlay.style.opacity = '0';
+            document.body.style.overflow = '';
+            setTimeout(() => overlay.classList.add('hidden'), 700);
+            userManuallyPaused = false;
+            playMusic();
+            fireConfetti();
+        }
+
+        // Coba putar secepat mungkin saat DOM siap & halaman selesai dimuat
+        document.addEventListener('DOMContentLoaded', playMusic);
+        window.addEventListener('load', playMusic);
+
+        // Fallback: nyalakan lagu pada interaksi pertama apa pun
+        const unlockEvents = ['click', 'touchstart', 'pointerdown', 'keydown', 'scroll'];
+        function unlockAudio() {
+            if (!isPlaying && !userManuallyPaused) {
+                playMusic();
+            }
+            if (isPlaying) {
+                unlockEvents.forEach(evt => document.removeEventListener(evt, unlockAudio));
+            }
+        }
+        unlockEvents.forEach(evt => {
+            document.addEventListener(evt, unlockAudio, { passive: true });
+        });
+
+        // 3. Interactive Candle Blowing
+        let candlesLit = true;
+        function blowCandles() {
+            if (!candlesLit) return;
+            candlesLit = false;
+
+            const flames = document.getElementById('flamesGroup');
+            const glow = document.getElementById('flameGlow');
+            const smoke = document.getElementById('smokeGroup');
+            const msg = document.getElementById('wishMessage');
+            const blowBtn = document.getElementById('blowBtn');
+            const relightBtn = document.getElementById('relightBtn');
+
+            flames.style.opacity = '0';
+            glow.style.opacity = '0';
+            smoke.classList.remove('opacity-0');
+            smoke.classList.add('smoke-puff');
+
+            msg.innerHTML = '<p class="text-sm sm:text-base font-medium text-skysoft-200">Yeay! Semoga semua harapan yang kamu ucapkan dalam hati beneran terkabul yaa, Dasya! 💙✨</p>';
+            blowBtn.classList.add('hidden');
+            relightBtn.classList.remove('hidden');
+
+            fireConfetti();
+        }
+
+        function relightCandles() {
+            candlesLit = true;
+            const flames = document.getElementById('flamesGroup');
+            const glow = document.getElementById('flameGlow');
+            const smoke = document.getElementById('smokeGroup');
+            const msg = document.getElementById('wishMessage');
+            const blowBtn = document.getElementById('blowBtn');
+            const relightBtn = document.getElementById('relightBtn');
+
+            flames.style.opacity = '1';
+            glow.style.opacity = '1';
+            smoke.classList.remove('smoke-puff');
+            smoke.classList.add('opacity-0');
+
+            msg.innerHTML = '<p class="text-sm sm:text-base text-skysoft-100/90">Lilinnya nyala lagi! Boleh banget nambah satu wish lagi ✨</p>';
+            blowBtn.classList.remove('hidden');
+            relightBtn.classList.add('hidden');
+        }
+
+        // 4. Scroll Reveal Observer
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.14 });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // 5. Active Chapter Dots
+        const sections = ['beranda', 'ucapan', 'harapan', 'wish', 'penutup'];
+        const dots = document.querySelectorAll('.chapter-dot');
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.id;
+                    dots.forEach(dot => {
+                        const active = dot.dataset.section === id;
+                        dot.classList.toggle('bg-skysoft-400', active);
+                        dot.classList.toggle('scale-125', active);
+                        dot.classList.toggle('ring-4', active);
+                        dot.classList.toggle('ring-skysoft-300/30', active);
+                    });
+                }
+            });
+        }, { threshold: 0.45 });
+
+        sections.forEach(id => {
+            const el = document.getElementById(id);
+            if (el) sectionObserver.observe(el);
+        });
+
+        // 6. Photo Lightbox
+        const photos = [
+            { src: "./images/dasya5.jpeg", caption: "01 • The Star of Today — Happy Birthday, Dasya! ✨" },
+            { src: "./images/dasya.jpeg", caption: "02 • Momen Favorit — Vibes tenang & santai" },
+            { src: "./images/dasya2.jpeg", caption: "03 • Cheers to New Goals ✌️" },
+            { src: "./images/dasya3.jpeg", caption: "04 • Good Vibes Always" }
+        ];
+        let currentPhotoIndex = 0;
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxCaption = document.getElementById('lightboxCaption');
+
+        function renderLightbox() {
+            lightboxImg.src = photos[currentPhotoIndex].src;
+            lightboxCaption.textContent = photos[currentPhotoIndex].caption;
+        }
+
+        function openLightbox(index) {
+            currentPhotoIndex = index;
+            renderLightbox();
+            lightbox.classList.remove('hidden');
+            lightbox.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.add('hidden');
+            lightbox.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function changeLightbox(step) {
+            currentPhotoIndex = (currentPhotoIndex + step + photos.length) % photos.length;
+            renderLightbox();
+        }
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        // Support swipe kiri/kanan di HP untuk ganti foto lightbox
+        let touchStartX = 0;
+        lightbox.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        lightbox.addEventListener('touchend', (e) => {
+            const deltaX = e.changedTouches[0].screenX - touchStartX;
+            if (Math.abs(deltaX) > 45) {
+                changeLightbox(deltaX < 0 ? 1 : -1);
+            }
+        }, { passive: true });
+
+        document.addEventListener('keydown', (e) => {
+            if (lightbox.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') changeLightbox(1);
+            if (e.key === 'ArrowLeft') changeLightbox(-1);
+        });
+    </script>
+</body>
+</html>
